@@ -85,7 +85,7 @@ mas install 640199958 1496833156 899247664 1432731683 1153157709 409201541 40918
 
 One command to quickly install all casks at once with **brew**:
 ```shell
-brew install --cask raycast appcleaner charles dash fork iina itsycal soulver visual-studio-code xcodes figma the-unarchiver telegram google-chrome warp transmission zoom devcleaner discord notion monitorcontrol steam via onedrive slack tunnelbear chatgpt sf-symbols sony-ps-remote-play logi-options+ finetune  macs-fan-control
+brew install --cask raycast appcleaner charles dash fork iina itsycal soulver visual-studio-code xcodes figma the-unarchiver telegram google-chrome warp transmission zoom devcleaner discord notion monitorcontrol steam via onedrive slack tunnelbear chatgpt sf-symbols sony-ps-remote-play logi-options+ finetune  macs-fan-control Pearcleaner
 ```
 
 ### Formulae

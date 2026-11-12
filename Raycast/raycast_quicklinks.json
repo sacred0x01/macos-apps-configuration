@@ -1,19 +1,22 @@
 [
-    {
-        "link": "https://www.youtube.com/results?search_query={argument}",
-        "name": "Search YouTube"
-    },
-    {
-        "link": "https://www.youtube.com/watch?v=jfKfPfyJRdk",
-        "name": "Open YouTube Lo-Fi"
-    },
-    {
-        "link": "https://www.youtube.com/watch?v=4xDzrJKXOOY",
-        "name": "Open YouTube Synthwave"
-    },
-    {
-        "link": "https://howlongtobeat.com/?q={argument}",
-        "name": "How Long to Beat",
-        "iconName": "clock-16"
-    }
+  {
+    "name": "How Long to Beat",
+    "link": "https://howlongtobeat.com/?q={argument}",
+    "icon": "game-controller"
+  },
+  {
+    "name": "Open YouTube Lo-Fi",
+    "link": "https://www.youtube.com/watch?v=rFZHOHl-L8A",
+    "icon": "link"
+  },
+  {
+    "name": "Open YouTube Synthwave",
+    "link": "https://www.youtube.com/watch?v=4xDzrJKXOOY",
+    "icon": "link"
+  },
+  {
+    "name": "Search YouTube",
+    "link": "https://www.youtube.com/results?search_query={argument}",
+    "icon": "link"
+  }
 ]
