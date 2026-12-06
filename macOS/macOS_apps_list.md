@@ -94,11 +94,12 @@ brew install --cask raycast appcleaner charles dash fork iina itsycal soulver vi
 | 1 | swiftlint            | [Link](https://github.com/realm/SwiftLint)              |
 | 2 | swiftgen             | [Link](https://github.com/SwiftGen/SwiftGen)            |
 | 3 | periphery            | [Link](https://github.com/peripheryapp/periphery)       |
+| 4 | mole                 | [Link](https://github.com/tw93/Mole)                    |
 
 One command to quickly install all formulae at once with **brew**:
 
 ```shell
-brew install swiftlint swiftgen periphery
+brew install swiftlint swiftgen periphery mole
 ```
 
 </br>
